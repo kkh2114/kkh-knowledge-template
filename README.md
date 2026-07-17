@@ -32,9 +32,11 @@ wiki/ raw/ inbox/    지식이 쌓이는 자리 (스켈레톤만 제공, 데이�
 ```bash
 git clone https://github.com/kkh2114/kkh-knowledge-template.git my-knowledge
 cd my-knowledge
-cp .env.example .env          # 경로·API 키 입력 (전부 선택)
-python3 -m venv .venv && .venv/bin/pip install graphifyy   # 지식 그래프 (선택)
+bash scripts/setup.sh         # 도구 점검·설치 자동화 (venv·의존성·그래프)
 ```
+
+설치 항목별 상세와 선택 기능(watch·Telegram·Desktop MCP·Obsidian)은 **[SETUP.md](./SETUP.md)** 참조.
+점검만 하려면 `bash scripts/setup.sh --check`.
 
 Claude Code에서 이 폴더를 열면 준비 끝. 기본 워크플로:
 
