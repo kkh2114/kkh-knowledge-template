@@ -1,0 +1,7 @@
+# Python 3.11+ 호환
+python-frontmatter>=1.1.0
+pyyaml>=6.0.2
+click>=8.1.7
+yt-dlp>=2026.3.17
+certifi>=2026.4.22
+trafilatura>=2.0.0

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/check-scale-trigger.sh\"",
+            "timeout": 15,
+            "statusMessage": "wiki 규모 임계치 점검"
+          }
+        ]
+      }
+    ]
+  }
+}

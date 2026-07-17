@@ -1,0 +1,15 @@
+# KKH-Knowledge Telegram Bot 의존성
+# 설치: pip install -r scripts/requirements_bot.txt
+# (메인 requirements.txt 와 별도 관리 — 봇 서버에만 필요)
+
+python-telegram-bot>=21.0
+requests>=2.32.0
+
+# 이하는 requirements.txt 와 공유 (봇 서버에도 설치 필요)
+trafilatura>=2.0.0
+yt-dlp>=2026.3.17
+certifi>=2026.4.22
+
+# YouTube 자막 추출 (3단계 fallback)
+youtube-transcript-api>=1.2.4
+google-genai>=0.8.0       # Gemini API (GEMINI_API_KEY 있을 때만 사용)

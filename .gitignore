@@ -1,0 +1,62 @@
+# ============================================================
+# KKH-Knowledge 템플릿 .gitignore
+# 원칙: 이 저장소에는 "구조(템플릿)"만 커밋한다.
+#        형성된 지식(wiki 페이지·raw·inbox·그래프)은 커밋되지 않는다.
+#        자기 지식까지 백업하려면 개인 비공개 포크에서 아래
+#        "지식 데이터" 블록을 제거하라.
+# ============================================================
+
+# --- 지식 데이터 (구조만 푸시 원칙) ---
+wiki/business/*
+wiki/personal/*
+wiki/_synthesis/*
+wiki/_changelog/*
+raw/*
+inbox/*
+graph/*
+graphify-out/
+# 구조 파일은 예외로 추적
+!wiki/business/.gitkeep
+!wiki/personal/.gitkeep
+!wiki/_synthesis/README.md
+!wiki/_changelog/README.md
+!raw/.gitkeep
+!inbox/.gitkeep
+!graph/.gitkeep
+wiki/index.md.bak
+wiki/.obsidian/
+wiki/.smart-env/
+
+# --- 비밀/환경변수 ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- OS / 에디터 ---
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Claude Code 로컬 상태 (설정·커맨드는 추적) ---
+.claude/settings.local.json
+.claude/.scale-notify-state
+
+# --- 기타 ---
+node_modules/
+*.log
+.cache/
+tmp/
+.trash/
