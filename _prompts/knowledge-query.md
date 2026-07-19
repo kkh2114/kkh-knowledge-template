@@ -53,5 +53,5 @@
 
 ## 범위 주의
 
-이 절차는 **Claude Code 세션용**이다. Claude Desktop에서는 llm-wiki-mcp(본문)와
+이 절차는 **Claude Code 세션용**이다. Claude Desktop에서는 pkm-manager-wiki-mcp(본문)와
 graphify MCP(관계)가 이미 분업하며, Desktop의 모델이 도구를 스스로 고른다.

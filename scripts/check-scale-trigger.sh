@@ -41,7 +41,7 @@ mkdir -p "$(dirname "$STATE_FILE")"
 echo "$now" > "$STATE_FILE"
 
 msg="📐 wiki 규모 임계치 도달 (페이지 ${page_count}/${PAGE_TRIGGER}, index ${index_lines}/${INDEX_TRIGGER}줄) — CMDS 보류 항목 재검토 시점입니다. 자세한 선택지는 Claude가 안내합니다."
-ctx="wiki 규모 임계치에 도달했다 (콘텐츠 페이지 ${page_count}개 ≥ ${PAGE_TRIGGER} 또는 index.md ${index_lines}줄 ≥ ${INDEX_TRIGGER}). CMDS 벤치마크(wiki/personal/CMDS-지식관리-시스템-분석.md §5)에서 '규모가 커지면 재검토'로 보류해 둔 선택지를 사용자에게 안내하라: ① index.md 도메인별 분할 + graphify 커뮤니티를 상위 네비게이션으로 승격 (CMDS Head Quarter 패턴) ② _prompts·AGENTS.md에 STATIC/DYNAMIC 마커 도입 (프롬프트 캐싱 효율) ③ frontmatter에 precedence·token-estimate 필드 추가 (다문서 로드 우선순위) ④ 검색 성능 점검: llm-wiki-mcp maxSearchResults 한도와 graphify 쿼리 응답 시간 실측. 사용자가 이번 세션에서 다른 작업 중이면 한 줄로만 알리고, 채택 여부를 물어본 뒤 선택 시 설계로 진행하라. 이 알림은 7일에 1회만 나온다 (scripts/check-scale-trigger.sh, 임계치는 KKH_SCALE_* 환경변수로 조정)."
+ctx="wiki 규모 임계치에 도달했다 (콘텐츠 페이지 ${page_count}개 ≥ ${PAGE_TRIGGER} 또는 index.md ${index_lines}줄 ≥ ${INDEX_TRIGGER}). CMDS 벤치마크(wiki/personal/CMDS-지식관리-시스템-분석.md §5)에서 '규모가 커지면 재검토'로 보류해 둔 선택지를 사용자에게 안내하라: ① index.md 도메인별 분할 + graphify 커뮤니티를 상위 네비게이션으로 승격 (CMDS Head Quarter 패턴) ② _prompts·AGENTS.md에 STATIC/DYNAMIC 마커 도입 (프롬프트 캐싱 효율) ③ frontmatter에 precedence·token-estimate 필드 추가 (다문서 로드 우선순위) ④ 검색 성능 점검: pkm-manager-wiki-mcp maxSearchResults 한도와 graphify 쿼리 응답 시간 실측. 사용자가 이번 세션에서 다른 작업 중이면 한 줄로만 알리고, 채택 여부를 물어본 뒤 선택 시 설계로 진행하라. 이 알림은 7일에 1회만 나온다 (scripts/check-scale-trigger.sh, 임계치는 KKH_SCALE_* 환경변수로 조정)."
 
 # JSON 출력 (systemMessage = 사용자 표시, additionalContext = 모델 주입)
 python3 - "$msg" "$ctx" <<'PYEOF'
